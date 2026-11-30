@@ -6,7 +6,7 @@
   "description": "BakeHouse REST API (Express + MongoDB)",
   "scripts": {
     "dev": "node --watch --env-file=.env src/index.js",
-    "start": "node --env-file=.env src/index.js",
+    "start": "node src/index.js",
     "seed": "node --env-file=.env scripts/seed.js"
   },
   "engines": { "node": ">=20.6" },
